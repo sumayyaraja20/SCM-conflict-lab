@@ -2,3 +2,4 @@ Project Title: Student Library Portal
 Team Members: Sumayya Raja and Sara
 Course: Software Configuration Management (SCM Lab 7)
 Status: In Progress
+Updated from GitHub.
