@@ -4,3 +4,4 @@ Course: Software Configuration Management (SCM Lab 7)
 Status: In Progress
 Updated from GitHub.
 Status: added from branch B
+Status: added from branch A
